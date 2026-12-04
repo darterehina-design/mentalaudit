@@ -481,3 +481,21 @@ ul{margin:0;padding-left:20px}
   .collage{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:200px 220px;height:auto}
   .collage .c-main{grid-column:1/-1}
 }
+
+/* Кадр 1: путь переехавшего — сезоны */
+.path-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:34px}
+.path-grid .frame,.series-grid .frame{grid-column:auto}
+#path .frame-body{gap:10px;font-size:16px}
+#path .frame-body h3.q{font:400 23px/1.25 'Pangolin',cursive}
+.path-list{margin:8px 0 0;padding-left:20px;display:grid;gap:6px}
+.season4{padding:26px;background:var(--white)}
+.season4-head{display:grid;gap:10px;margin-bottom:22px}
+.season4-head .caption{justify-self:start;transform:rotate(-1.5deg)}
+.season4-head h3{font:800 clamp(24px,2.6vw,34px)/1.1 'Unbounded',Arial,sans-serif}
+.series-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.path-final{display:flex;flex-wrap:wrap;align-items:center;gap:18px 26px;margin-top:38px}
+.path-final .bubble{max-width:640px}
+@media (max-width:1000px){.series-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.path-grid,.series-grid{grid-template-columns:1fr}.season4{padding:16px}}
+#path .coach-help{margin-top:4px}
+#path .frame-top span{white-space:nowrap}#path .frame-top b{text-align:right}
