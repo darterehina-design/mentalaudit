@@ -57,6 +57,10 @@
 .then-now{display:grid;gap:16px;margin:6px 0 20px}
 .then-now p{margin:0}
 .then-now b{font:800 15px/1 'Unbounded',sans-serif;background:var(--gold);color:var(--ink);padding:4px 8px;margin-right:8px}
+.teaser{margin-top:30px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 30px;align-items:center;max-width:980px}
+.teaser p{margin:0}
+.teaser-q{font:800 22px/1.25 'Unbounded',sans-serif;grid-column:1/-1}
+@media (max-width:760px){.teaser{grid-template-columns:1fr}.teaser .btn{justify-self:start}}
 @media (max-width:760px){.offers,.results{grid-template-columns:1fr}}
 </style>
 <section class="cover">
@@ -169,9 +173,10 @@
       <li>Каждый шаг даёт информацию для следующего.</li>
       <li>Результат — благодаря вам, а не ретроградному Меркурию.</li>
     </ol>
-    <div class="cta-row" style="margin-top:30px;align-items:center">
-      <p style="margin:0;font-size:18px;font-weight:600">Хотите узнать подробнее, как это работает в вашей ситуации?</p>
-      <a class="btn btn-gold" href="https://cal.com/daria-mentalaudit/%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B8-%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B8-%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80-45-%D0%BC%D0%B8%D0%BD%D1%83%D1%82" target="_blank" rel="noopener">Записаться на разбор, 45 мин</a>
+    <div class="teaser">
+      <p class="teaser-q">Какие 3 из этих 10 сейчас важнее всего именно для вас?</p>
+      <p>Тест за 4 минуты покажет ваш главный затык, на чём на самом деле держится ваша база и какие чувства удерживают от перемен. И даст 4 шага, которые можно сделать уже на этой неделе. Без диагнозов и регистрации.</p>
+      <a class="btn btn-pink" href="test.html">Пройти тест</a>
     </div>
   </div>
 </section>
