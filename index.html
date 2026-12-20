@@ -61,6 +61,10 @@
 .teaser p{margin:0}
 .teaser-q{font:800 22px/1.25 'Unbounded',sans-serif;grid-column:1/-1}
 @media (max-width:760px){.teaser{grid-template-columns:1fr}.teaser .btn{justify-self:start}}
+.promise{margin:0 0 18px;font-weight:700;border-top:2px dashed var(--ink);padding-top:12px}
+.tickets2{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.tickets2 .ticket{transform:none}
+@media (max-width:760px){.tickets2{grid-template-columns:1fr;gap:32px}}
 @media (max-width:760px){.offers,.results{grid-template-columns:1fr}}
 </style>
 <section class="cover">
@@ -240,19 +244,20 @@
       <h2>Давайте знакомиться</h2>
       <p>Начните с бесплатного разбора: 45 минут, чтобы посмотреть на вашу ситуацию, найти, что держит на месте, и наметить первый шаг.</p>
     </div>
-    <div class="tickets" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));max-width:860px">
+    <div class="tickets tickets2">
       <article class="ticket main">
         <div class="ticket-head"><small>Личная встреча</small><h3>Бесплатный разбор</h3></div>
         <div class="ticket-body">
           <p class="price">0 €<small>45 минут, онлайн, на русском</small></p>
-          <ul><li>Разбираем вашу ситуацию и что сейчас держит на месте</li><li>Находим, какие возможности вы пока не используете</li><li>Намечаем первый шаг</li><li>Честно скажу, если вам сейчас нужен не коучинг</li></ul>
+          <ul><li>Формулируем один запрос</li><li>Фиксируем, какой результат вы получите от этой встречи и какой — через 3 месяца по вашему запросу</li><li>Разбираем ваш контекст</li><li>Даю развивающую обратную связь</li><li>Показываю, как могу помочь с учётом вашего запроса и пути к результату через 3 месяца</li><li>Честно скажу, если коучинг вам сейчас не подойдёт</li></ul>
+          <p class="promise">На выходе из разбора у вас 100% будет то, зачем вы пришли.</p>
           <a class="btn btn-ink" href="https://cal.com/daria-mentalaudit/%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B8-%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B8-%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80-45-%D0%BC%D0%B8%D0%BD%D1%83%D1%82" target="_blank" rel="noopener">Записаться на разбор</a>
         </div>
       </article>
       <article class="ticket">
-        <div class="ticket-head"><small>Группа до 10 человек</small><h3>Ближний круг</h3></div>
+        <div class="ticket-head"><small>Закрытый чат в Telegram</small><h3>Ближний круг</h3></div>
         <div class="ticket-body">
-          <p class="price">0 €<small>Первый месяц. Дальше 15 € или 15 $ в месяц, выйти можно в любой момент</small></p>
+          <p class="price">15 €<small>Первый месяц. Дальше 25 € в месяц, если поймёте, насколько это ценно для вас. Отказаться от подписки можно в любой момент</small></p>
           <ul><li>90 дней «Туда, где навстречу»</li><li>Zoom раз в неделю и Telegram-чат</li><li>Для переехавших в любую страну</li><li><a class="link" href="krug.html">Подробнее о программе</a></li></ul>
           <a class="btn btn-pink" href="https://t.me/dar_terehina" target="_blank" rel="noopener">Написать Дарье</a>
         </div>
